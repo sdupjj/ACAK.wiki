@@ -16,7 +16,24 @@ Click "core_setup" button to sheet "core_setup". It is where all global setup lo
 "ACAKSetupSheet" =  Just after ACAK open and before ACAK close, which actions should be fulfilled.  
 "IFSheet" = Where puts all the eye interface.  
 "CountSheet" = Where puts all count and their values.  
-"IFdisplayinScreenCol" = which column show the result of eye interface in "ScreenSheet"
-
+"IFdisplayinScreenCol" = which column show the result of eye interface in "ScreenSheet".  
+"VinScreenRow" = Which row shows "V" in "ScreenSheet".  
+"M00 Judge TOTAL MAX" = If limits single column max run times.  
+"M00 Judge ONE MAX" = If limits ONE engine max run times.  
+"M00 ROW TOTAL MAX" = Which row shows limits single column max run times.  
+"M00 ROW TOTAL" = Which row shows single column run times totally.  
+"M00 ROW ONE MAX" = Which row shows limits ONE engine max run times.  
+"M00 ROW ONE" = Which row shows single column run times this time.  
+"M01 Row Start Number" = Which row M01 starts.  
+"M01 Col Start Number" = Which column M01 starts.  
+"M01 Rows" = How many rows does M01 have.  
+"M01 Cols" = How many columns does M01 have. 
+"M02 Row Start Number" = Which row M02 starts.  
+"M02 Col Start Number" = Which column M02 starts.  
+"M02 Rows" = How many rows does M02 have.  
+"M02 Cols" = How many columns does M01 have. 
+"LogSheet" = Which sheet puts the log.  
+"Logfolder" = In which sub folder archive the log.txt .   
+"picfolder" = In which sub folder put the pictures (ignore).  
 
  
