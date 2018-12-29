@@ -1,4 +1,4 @@
-## Let's make sure you can run ACAK Core in your computer.
+### Let's make sure you can run ACAK Core in your computer.
 (1) Download the xlsm file from Github and put it in a comfortable file folder.  
 (2) Run it.  
 (3) You should be in sheet"core_homepage" with ACAK logo and some sheets shortcuts. Click button "core_setup".  
