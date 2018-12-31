@@ -45,11 +45,14 @@ They are "M01 Rows" , "M01 Cols" , "M02 Row Start Number" , "M02 Col Start Numbe
 ## 4. Arsenal
 As mentioned, Actions and Interface Sensors are the hands and eyes of ACAK.  
 1. You can find all availalbe Actions and Interface Sensors in sheet "core_actions" and sheet "core_ifcamp". 
-2. Configure Interface Sensors in sheet"core_if". If you want to add one more IF, just need add one more line in sheet"core_if".Then double click column B. Select what you want.
+2. Configure Interface Sensors in sheet"core_if". If you want to add one more IF, just need add one more line in sheet"core_if".Then double click column B. Select what you want.  
 ![](https://github.com/sdupjj/ACAK/blob/master/screenshots/select_IF.png)
 3. Add/Change one more action in M02, "core_engine_setup" and "core_ACAK_setup". Just double click where you want to put the new action. And select it.
 ![](https://github.com/sdupjj/ACAK/blob/master/screenshots/20181229%20SS%2002.png)
 4. Based on point 3.3, some settings should be changed. Pls also changed IF, M00, M01, M02 in screen "core_screen" if need.  
-## 5. Built-in function COUNT
-1. I want to have a friend place to put some variables. It should be very easy to modify. So I build a sheet"core_count".
-
+## 5. Built-in function COUNT  
+1. I want to have a friend place to put some variables. It should be very easy to modify. So I built a sheet"core_count".
+There could be hundreds of "countXXX" to be used.  
+2. Some actions work with these countXXX, such as a_AddOne(Whichcount As String). The built-in interface sensor "if_IFonCo" is also linked with countXXX.  
+![](https://github.com/sdupjj/ACAK/blob/master/screenshots/core_count.png)
+ 
