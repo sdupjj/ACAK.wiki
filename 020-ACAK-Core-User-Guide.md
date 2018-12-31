@@ -10,11 +10,16 @@ https://github.com/sdupjj/ACAK/wiki/021-Engine-Setup
 3.  One engine mechanism (a loop :  Detecting environment => Deciding which bundle of actions should run =>  Run these actions )  
 
 ## Let's switch to sheet "core_screen".  
-There are some tables in it.  
-1.  Area 1 is to show how many loops One Engine can run after fired/ how many loops One Engine have run after ACAK Core.xlsm opened / how many loops One Engine have run after fired.  
-2.  Area 2 is to show how many loops One Engine has run in different columns. We can set the maximum for total run times and repeat run times for a column.  
-3.  Area 3 is where all detective sensors show the result (three result, Green/1 ; Red/0 ; Gray/0)  
-4.  
+![](https://github.com/sdupjj/ACAK/blob/master/screenshots/core_screen%20-%202.png)
+  
+1. Area 1 is to display current status of ACAK. 2 values : Green/"Done" and Red/"Working".  
+2. Area 2 is to display the "V" above the selected column in M01.  
+3. Area 3 is M00. It is to show how many loops One Engine has run in different columns. We can set the maximum for total run times and repeat run times for a column.  
+4. Area 4 is M01. After area 7 get the reslut , ACAK will find the availabe column in M01.  
+5. Area 5 is M02. Since Area 4,  ACAK will find the availabe column in M02. Then ACAK will run the related  actions in right column of M02.  
+6. Area 6 is to show how many loops One Engine can run after fired/ how many loops One Engine have run after ACAK Core.xlsm opened / how many loops One Engine have run after fired. 
+7. Area 7 is to linked with variant interface detective sensors.(three result, Green/1 ; Red/0 ; Gray/0)  
+8. Area 8 is buttons. "One" is to fire the One Engine. "Check status" is to run Area 7 / IFs one time.
 
 
 
