@@ -13,6 +13,6 @@ Me(sdupjj1987@163.com)
 Excel/VBA + Python(optional)
 
 ### Required environment:
-Windows 7 + Excel 2016
+Windows + Excel(>=2007) 
 
 
