@@ -49,5 +49,7 @@ As mentioned, Actions and Interface Sensors are the hands and eyes of ACAK.
 ![](https://github.com/sdupjj/ACAK/blob/master/screenshots/select_IF.png)
 3. Add/Change one more action in M02, "core_engine_setup" and "core_ACAK_setup". Just double click where you want to put the new action. And select it.
 ![](https://github.com/sdupjj/ACAK/blob/master/screenshots/20181229%20SS%2002.png)
-4. Based on point 3.3, some settings should be changed.
+4. Based on point 3.3, some settings should be changed. Pls also changed IF, M00, M01, M02 in screen "core_screen" if need.  
+## 5. Built-in function COUNT
+1. I want to have a friend place to put some variables. It should be very easy to modify. So I build a sheet"core_count".
 
