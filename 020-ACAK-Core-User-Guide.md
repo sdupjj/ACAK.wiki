@@ -1,4 +1,5 @@
 ### Please make sure you have try to follow ACAK Core quick start at first.  
+https://github.com/sdupjj/ACAK/wiki/015-Quick-Start-For-ACAK-Core
 
 ACAK Core is very simple program. Less than 300 Kb is very mini. The logic of ACAK Core is very simple, too.  
 1.  Doing something when ACAK opened, doing something when ACAK closed.  
@@ -19,7 +20,8 @@ https://github.com/sdupjj/ACAK/wiki/021-Engine-Setup
 5. Area 5 is M02. Since Area 4,  ACAK will find the availabe column in M02. Then ACAK will run the related  actions in right column of M02.  
 6. Area 6 is to show how many loops One Engine can run after fired/ how many loops One Engine have run after ACAK Core.xlsm opened / how many loops One Engine have run after fired. 
 7. Area 7 is to linked with variant interface detective sensors.(three result, Green/1 ; Red/0 ; Gray/0)  
-8. Area 8 is buttons. "One" is to fire the One Engine. "Check status" is to run Area 7 / IFs one time.
+8. Area 8 is buttons. "One" is to fire the One Engine. "Check status" is to run Area 7 / IFs one time. "*PS1" & "*PS2" is to show the comments. "Close" is to close the comments. "1","2"..."1000" is to setup the One Engine loop times.
+
 
 
 
