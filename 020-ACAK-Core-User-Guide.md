@@ -1,6 +1,6 @@
 ### Please make sure you have try to follow ACAK Core quick start at first.  
 https://github.com/sdupjj/ACAK/wiki/015-Quick-Start-For-ACAK-Core
-
+## 0. Idea of ACAK
 ACAK Core is very simple program. Less than 300 Kb is very mini. The logic of ACAK Core is very simple, too.  
 1.  Doing something when ACAK opened, doing something when ACAK closed.  
 Pls click this link to learn more:  
@@ -10,7 +10,7 @@ Pls click this link to learn more:
 https://github.com/sdupjj/ACAK/wiki/021-Engine-Setup 
 3.  One engine mechanism (a loop :  Detecting environment => Deciding which bundle of actions should run =>  Run these actions )  
 
-## Let's switch to sheet "core_screen".  
+## 1. Let's switch to sheet "core_screen".  
 ![](https://github.com/sdupjj/ACAK/blob/master/screenshots/core_screen%20-%202.png)
   
 1. Area 1 is to display current status of ACAK. 2 values : Green/"Done" and Red/"Working".  
