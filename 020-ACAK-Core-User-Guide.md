@@ -1,7 +1,7 @@
 ### Please make sure you have try to follow ACAK Core quick start at first.  
 https://github.com/sdupjj/ACAK/wiki/015-Quick-Start-For-ACAK-Core
 ## 0. Idea of ACAK
-ACAK Core is very simple program. Less than 300 Kb is very mini. The logic of ACAK Core is very simple, too.  
+ACAK Core is very simple program. Size(Less than 300 Kb) is very mini. The logic of ACAK Core is very simple, too.  
 1.  Doing something when ACAK opened, doing something when ACAK closed.  
 Pls click this link to learn more:  
 https://github.com/sdupjj/ACAK/wiki/022-ACAK-Setup
