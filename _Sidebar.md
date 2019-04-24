@@ -1,6 +1,3 @@
 * [[Wiki主页/Wiki Home|Home]]
-* [[ACAK Core 快速入门|016 ACAK Core 快速入门]]
-* [[ACAK 插件 快速入门|019 ACAK 插件 快速入门]]
-* [[Quick Start For ACAK Core|015-Quick-Start-For-ACAK-Core]]
-* [[Quick Start For ACAK Plugin|018-Quick-Start-For-ACAK-Plugin]]
-* [[ACAK Core User Guide|020-ACAK-Core-User-Guide]]
+* [[ACAK 入门教程 00|000 ACAK 入门教程 00]]
+* [[ACAK 入门教程 01|001 ACAK 入门教程 01]]
